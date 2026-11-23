@@ -5,7 +5,7 @@
 |------|--------------------------|--------------------|---------|
 | [code1] | @[FatimaMtz08]        | Recording          | Claude  |
 | [code2] | @[NataliaGarza1227]   | Coding and tinyML  | Claude  |
-| [code3] | @[anotniocarrillo987] | Analysis           | Claude  |
+| [code3] | @[anotniocarrillo987] | Analysis           | Gemini  |
 
 ## 1. Data acquisition
 30 recordings, 150 trials, 6 sessions, 1 person.
